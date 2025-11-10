@@ -1,0 +1,140 @@
+body {
+    background: url(assets/Final+Gohan.webp);
+    color: black;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+.header {
+    margin: auto;
+    margin-bottom: 100px;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    margin: 10px;
+    font-size: x-large;
+}
+
+/* Postagem 3 */
+
+.conteudo3 {
+    display: inline-block;                /* permite tamanho e posicionamento */
+    position: relative;                   /* necessário pro texto ficar por cima */
+    width: 300px;                         /* largura do bloco */
+    height: 200px;                        /* altura do bloco */
+    background-image: url(assets/thumb-1920-656016.jpg);   /* imagem de fundo */
+    background-size: cover;               /* cobre todo o espaço */
+    background-position: center;          /* centraliza a imagem */
+    color: white;                         /* cor do texto */
+    text-decoration: none;                /* remove sublinhado */
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;                   /* centraliza o texto horizontalmente */
+    border-radius: 10px;                  /* opcional: cantos arredondados */
+    overflow: hidden;                     /* corta o que sair da div */
+}
+
+.conteudo3::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* preto 50% transparente */
+}
+
+.conteudo3 span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.conteudo3:hover {
+    opacity: 0.85;
+}
+
+/*POSTAGEM2 */
+
+.conteudo2 {
+    display: inline-block;                /* permite tamanho e posicionamento */
+    position: relative;                   /* necessário pro texto ficar por cima */
+    width: 300px;                         /* largura do bloco */
+    height: 200px;                        /* altura do bloco */
+    background-image: url(assets/d695404cb0416408a3005c5a9cae7a1e4357fee3r1-489-266_hq.gif);   /* imagem de fundo */
+    background-size: cover;               /* cobre todo o espaço */
+    background-position: center;          /* centraliza a imagem */
+    color: white;                         /* cor do texto */
+    text-decoration: none;                /* remove sublinhado */
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;                   /* centraliza o texto horizontalmente */
+    border-radius: 10px;                  /* opcional: cantos arredondados */
+    overflow: hidden;                     /* corta o que sair da div */
+}
+
+.conteudo2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* preto 50% transparente */
+}
+
+.conteudo2 span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.conteudo2:hover {
+    opacity: 0.85;
+}
+
+/*POSTAGEM1*/
+
+.conteudo1 {
+    display: inline-block;                /* permite tamanho e posicionamento */
+    position: relative;                   /* necessário pro texto ficar por cima */
+    width: 300px;                         /* largura do bloco */
+    height: 200px;                        /* altura do bloco */
+    background-image: url(assets/maxresdefault.jpg);   /* imagem de fundo */
+    background-size: cover;               /* cobre todo o espaço */
+    background-position: center;          /* centraliza a imagem */
+    color: white;                         /* cor do texto */
+    text-decoration: none;                /* remove sublinhado */
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;                   /* centraliza o texto horizontalmente */
+    border-radius: 10px;                  /* opcional: cantos arredondados */
+    overflow: hidden;                     /* corta o que sair da div */
+}
+
+.conteudo1::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* preto 50% transparente */
+}
+
+.conteudo1 span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.conteudo1:hover {
+    opacity: 0.85;
+}
